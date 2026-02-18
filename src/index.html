@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../src/assets/css/output.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <title>Anker Guinea</title>
+  <style>
+    .social-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      border-radius: 14px;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+
+      color: white;
+      transition: all 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* glow background animation */
+    .social-icon::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg,
+          transparent,
+          rgba(255, 255, 255, 0.25),
+          transparent);
+      transform: translateX(-120%);
+      transition: 0.6s;
+    }
+
+    .social-icon:hover::before {
+      transform: translateX(120%);
+    }
+
+    /* hover animation */
+    .social-icon:hover {
+      transform: translateY(-6px) scale(1.08);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+
+    /* icon animation */
+    .social-icon svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .social-icon:hover svg {
+      transform: scale(1.2) rotate(6deg);
+    }
+  </style>
+
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+  <header id="header" class="absolute w-full z-50">
+
+    <!-- TOP TEXT -->
+    <div id="topBar" class="text-white text-xs sm:text-sm py-2 sm:py-3 transition-all duration-300">
+      <div class="max-w-325 mx-auto px-4">
+        Bienvenido a Anker Business company
+      </div>
+    </div>
+
+    <div id="navWrapper" class="max-w-325 mx-auto px-4 mt-1 transition-all duration-300">
+
+      <div id="navbar"
+        class="bg-white rounded-xl px-4 sm:px-8 py-4 flex items-center justify-between shadow-sm transition-all duration-300">
+
+        <img src="../src/assets/img/logo.png" alt="Logo" class="h-12 sm:h-16 hover:scale-105 transition-transform duration-300" />
+
+        <nav class="hidden lg:flex items-center gap-10 text-[16px] xl:text-[18px] text-gray-700 font-medium">
+
+          <a href="index.html" class="hover:text-[#F88E20] hover:translate-x-1 transition lg:border-l lg:border-gray-300 lg:pl-4">
+            Acceuil
+          </a>
+
+          <a href="services.html" class="hover:text-[#F88E20] hover:translate-x-1 transition lg:border-l lg:border-gray-300 lg:pl-4">
+            Nos Services
+          </a>
+
+          <a href="#" class="hover:text-[#F88E20] hover:translate-x-1 transition lg:border-l lg:border-gray-300 lg:pl-4">
+            Portfolio
+          </a>
+
+          <a href="#" class="hover:text-[#F88E20] hover:translate-x-1 transition lg:border-l lg:border-gray-300 lg:pl-4">
+            Contact
+          </a>
+
+          <div class="flex items-center gap-2 cursor-pointer lg:border-l lg:border-gray-300 lg:pl-4">
+            <img src="https://flagcdn.com/w20/fr.png" class="h-4" alt="">
+            <span>Français</span>
+          </div>
+
+          <div class="text-2xl cursor-pointer">≡</div>
+
+          <div
+            class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center cursor-pointer hover:bg-gray-100 transition">
+            <i data-lucide="search"></i>
+          </div>
+
+        </nav>
+
+        <button id="menuBtn" class="lg:hidden text-2xl">☰</button>
+
+      </div>
+    </div>
+
+    <div id="mobileMenu"
+      class="hidden lg:hidden bg-white shadow-lg mx-4 mt-2 rounded-xl p-6 space-y-4 text-gray-700 font-medium">
+
+      <a href="index.html" class="block">Acceuil</a>
+      <a href="services.html" class="block">Nos Services</a>
+      <a href="#" class="block">Portfolio</a>
+      <a href="#" class="block">Contact</a>
+
+    </div>
+
+  </header>
+
+  <section class="relative min-h-[120vh] overflow-hidden">
+
+    <div class="flex flex-col justify-center lg:flex-row min-h-screen">
+      <!-- LEFT SIDE -->
+      <div class="flex items-center relative w-full lg:w-1/2 min-h-[80vh] lg:h-screen bg-cover bg-center"
+        style="background-image:url('../src/assets/img/main-slider/pattern-1.jpg')">
+
+        <div class="relative z-10 flex flex-col justify-center h-full px-6 sm:px-12 lg:pl-16 text-white lg:mt-54 mb-10">
+
+          <div class="text-sm sm:text-lg lg:text-sm mb-4 sm:mb-6">
+            Creation de logiciels et d'applications pour entreprises
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-3xl leading-tight font-semibold lg:font-bold">
+            Votre projet nous interesse,
+            <br>
+            <span class="text-[#F88E20]">
+              Pensez-y et nous le realisons
+            </span>
+          </h1>
+
+          <div class="flex flex-wrap gap-4 sm:gap-6 mt-8 sm:mt-10 mb-6">
+            <a class="bg-white text-black font-semibold px-6 sm:px-10 py-3 sm:py-4 hover:bg-[#F88E20] hover:text-white transition-colors duration-300 cursor-pointer">
+              En Savoir Plus
+            </a>
+
+            <a class="border border-white font-semibold px-6 sm:px-10 py-3 sm:py-4 hover:bg-white hover:text-black transition-all duration-300 cursor-pointer">
+              Contactez-Nous
+            </a>
+          </div>
+          <!-- Social Sidebar -->
+          <ul class="flex flex-row gap-4 sm:gap-6 z-50">
+
+            <li>
+              <a href="#" class="social-icon">
+                <i data-lucide="facebook"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-icon">
+                <i data-lucide="twitter"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-icon">
+                <i data-lucide="instagram"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-icon">
+                <i data-lucide="linkedin"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="#" class="social-icon">
+                <i data-lucide="send"></i>
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+      </div>
+      <!-- RIGHT SIDE -->
+      <div class="hidden lg:block lg:w-1/2 bg-cover bg-center"
+        style="background-image:url('../src/assets/img/0123.jpg')">
+      </div>
+
+    </div>
+    <!-- BLUE TEXT BOX -->
+    <div
+      class="relative lg:absolute lg:right-16 lg:-bottom-5 bg-[#0c2c47] text-white w-full lg:max-w-lg lg:w-150 px-6 sm:px-10 lg:p-10 py-10">
+
+      <p class="text-base sm:text-lg lg:text-[18px] leading-relaxed lg:leading-8.5">
+        <span class="text-[#F88E20]">Anker</span>
+        Anker Anker réalise des applications Web et Mobiles pour satisfaire vos besoins quotidiens. Contrairement aux
+        progiciels, avec des solutions personnalisées, vous êtes propriétaire d'un logiciel qui n'intègre que les
+        fonctionnalités dont vous avez besoin. Un développement basé sur votre cahier des charges, intégrant vos
+        contraintes et spécificités métier pour une adaptation correspondant à votre activité.
+      </p>
+    </div>
+  </section>
+  <section class="max-w-7xl mx-4 px-4 py-20 font-sans">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-y-4">
+        <div class="bg-[#0B1C2E] p-10 text-center rounded-sm shadow-lg hover:bg-[#1E5D9B] hover:-translate-y-2 transition-all duration-300 cursor-default group">
+          <i data-lucide="brain" class="text-[#f88e20] w-20 h-20 mx-auto mb-8 group-hover:scale-110 transition-transform duration-300"></i>
+          <h3 class="text-white font-bold uppercase text-[1.2rem] mb-5 tracking-wide">Étude Gratuite du Projet</h3>
+          <p class="text-white text-[1rem] leading-relaxed">Nous définissons avec vous les contours de votre projet en
+            vous accompagnant dans la rédaction de votre cahier des charges.</p>
+        </div>
+
+        <div class="bg-[#0B1C2E] p-10 text-center rounded-sm shadow-lg md:transform md:translate-y-16 hover:bg-[#1E5D9B] hover:-translate-y-2 transition-all duration-300 cursor-default group">
+          <i data-lucide="bar-chart" class="text-[#f88e20] w-20 h-20 mx-auto mb-8 group-hover:scale-110 transition-transform duration-300"></i>
+          <h3 class="text-white font-bold uppercase text-[1.2rem] mb-5 tracking-wide">Analyse Fonctionnelle et Technique
+          </h3>
+          <p class="text-white text-[1rem] leading-relaxed">Définir avec précision toutes les règles de gestion, le
+            design ainsi que tous les écrans de votre application.</p>
+        </div>
+
+        <div class="bg-[#0B1C2E] p-10 text-center rounded-sm shadow-lg hover:bg-[#1E5D9B] hover:-translate-y-2 transition-all duration-300 cursor-default group">
+          <i data-lucide="code" class="text-[#f88e20] w-20 h-20 mx-auto mb-8 group-hover:scale-110 transition-transform duration-300"></i>
+          <h3 class="text-white font-bold uppercase text-[1.2rem] mb-5 tracking-wide">Développement</h3>
+          <p class="text-white text-[1rem] leading-relaxed">Nos analystes programmeurs développent votre logiciel en
+            suivant les normes et en respectant les conventions.</p>
+        </div>
+
+        <div class="bg-[#0B1C2E] p-10 text-center rounded-sm shadow-lg md:transform md:translate-y-16 hover:bg-[#1E5D9B] hover:-translate-y-2 transition-all duration-300 cursor-default group">
+          <i data-lucide="check-circle" class="text-[#f88e20] w-20 h-20 mx-auto mb-8 group-hover:scale-110 transition-transform duration-300"></i>
+          <h3 class="text-white font-bold uppercase text-[1.2rem] mb-5 tracking-wide">Tests</h3>
+          <p class="text-white text-[1rem] leading-relaxed">Soyez à la pointe de la technologie et ne laissez plus les
+            outils électroniques avoir des secrets pour vous.</p>
+        </div>
+
+        <div class="bg-[#0B1C2E] p-10 text-center rounded-sm shadow-lg hover:bg-[#1E5D9B] hover:-translate-y-2 transition-all duration-300 cursor-default group">
+          <i data-lucide="package" class="text-[#f88e20] w-20 h-20 mx-auto mb-8 group-hover:scale-110 transition-transform duration-300"></i>
+          <h3 class="text-white font-bold uppercase text-[1.2rem] mb-5 tracking-wide">Livraison et Installation</h3>
+          <p class="text-white text-[1rem] leading-relaxed">Nous installons votre logiciel et vous accompagnons dans sa
+            prise en main.</p>
+        </div>
+      </div>
+
+      <div class="lg:pl-12 pt-10">
+        <h2 class="text-[#0B1C2E] text-[2.7rem] lg:text-xl leading-tight font-bold mb-6">Avantages d'une application
+          personnalisée
+        </h2>
+        <p class="text-gray-600 text-[1.2rem] mb-12">Anker vous aide à réaliser ou analyser votre Spécification
+          Fonctionnelle et à formaliser les spécifications et le cadre de votre Projet.</p>
+
+        <div class="space-y-10">
+          <div class="flex gap-6 hover:bg-gray-50 p-2 rounded-lg transition-colors">
+            <i data-lucide="sliders" class="text-[#082c52] w-14 h-14 shrink-0"></i>
+            <div>
+              <h4 class="text-[#1E5D9B] font-bold text-[1.2rem] mb-2">Adaptation parfaite à vos besoins et contraintes
+              </h4>
+              <p class="text-gray-500 text-[1rem]">Nous sommes autorisés à réparer téléphones et téléviseurs.</p>
+            </div>
+          </div>
+          <div class="flex gap-6 hover:bg-gray-50 p-2 rounded-lg transition-colors">
+            <i data-lucide="check-circle" class="text-[#082c52] w-14 h-14 shrink-0"></i>
+            <div>
+              <h4 class="text-[#1E5D9B] font-bold text-[1.2rem] mb-2">Aucune fonction superflue</h4>
+              <p class="text-gray-500 text-[1rem]">Apprenez les rudiments sur la création de sites web, d'applications
+                web et mobiles.</p>
+            </div>
+          </div>
+          <div class="flex gap-6 hover:bg-gray-50 p-2 rounded-lg transition-colors">
+            <i data-lucide="target" class="text-[#082c52] w-14 h-14 shrink-0"></i>
+            <div>
+              <h4 class="text-[#1E5D9B] font-bold text-[1.2rem] mb-2">Utilisation simple et intuitive, basée sur vos
+                préférences</h4>
+              <p class="text-gray-500 text-[1rem]">Apprenez les rudiments sur la création de sites web.</p>
+            </div>
+          </div>
+          <div class="flex gap-6 hover:bg-gray-50 p-2 rounded-lg transition-colors">
+            <i data-lucide="trophy" class="text-[#082c52] w-14 h-14 shrink-0"></i>
+            <div>
+              <h4 class="text-[#1E5D9B] font-bold text-[1.2rem] mb-2">Valorisez votre entreprise grâce aux gains de
+                productivité</h4>
+              <p class="text-gray-500 text-[1rem]">Apprenez les rudiments sur la création de sites web, d'applications
+                web et mobiles.</p>
+            </div>
+          </div>
+          <div class="flex gap-6">
+            <i data-lucide="trending-up" class="text-[#082c52] w-14 h-14 shrink-0"></i>
+            <div>
+              <h4 class="text-[#1E5D9B] font-bold text-[1.2rem] mb-2">Évolutif, un programme personnalisé s'adapte à
+                vous</h4>
+              <p class="text-gray-500 text-[1rem]">Formation en gestion de communauté et apprentissage de la vente sur
+                les réseaux sociaux.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-14 flex items-center gap-8">
+          <button
+            class="w-16 h-16 rounded-full border-2 border-orange-200 flex items-center justify-center text-orange-400 text-xl hover:bg-orange-50 transition shadow-md hover:scale-110 hover:border-[#f88e20] hover:text-[#f88e20]">
+            <span class="ml-1">▶</span>
+          </button>
+          <a href="#"
+            class="bg-[#1E5D9B] text-white px-10 py-5 font-bold text-[1.1rem] hover:bg-[#164a7d] transition shadow-lg inline-block">
+            Télécharger La Brochure
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <section class="relative bg-[#082c52]">
+    <div class="flex flex-col lg:flex-row min-h-175">
+
+      <div class="lg:w-1/2 h-100 lg:h-auto overflow-hidden">
+        <img src="../src/assets/img/resource/img1.png" alt="Équipe Anker" class="w-full h-full object-cover">
+      </div>
+
+      <div class="lg:w-1/2 p-8 md:p-16 lg:py-24 text-white relative pb-32">
+        <div class="max-w-xl">
+          <span class="text-[#E67E22] text-xs font-bold uppercase tracking-[0.2em] mb-3 block">Rejoignez-Nous</span>
+          <h2 class="text-3xl md:text-4xl font-bold mb-12">Pourquoi Choisir Anker ?</h2>
+
+          <div class="space-y-12">
+            <div class="flex gap-5 hover:bg-white/5 transition-colors duration-300 rounded-xl p-4 -ml-4">
+              <div class="mt-1">
+                <div class="border-2 border-[#E67E22] rounded-full w-6 h-6 flex items-center justify-center group">
+                  <span class="text-[#E67E22] text-[10px] group-hover:bg-[#E67E22] group-hover:text-white transition-all">➔</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg mb-3">Une équipe à votre écoute <span class="text-[#E67E22]">écoute</span>
+                </h4>
+                <p class="text-white text-[16px] leading-relaxed">
+                  Avec nos équipes, vous avez la garantie d'une réponse à vos besoins opérationnels dans un contexte de
+                  mobilité en technologies évolutives et innovantes. Notre qualité d'écoute se traduit concrètement par
+                  notre compréhension du besoin, l'appropriation de vos problématiques métier et notre accompagnement
+                  tout au long du cycle de vie du projet, pour vous offrir un résultat opérationnel conforme à vos
+                  attentes.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 hover:bg-white/5 transition-colors duration-300 rounded-xl p-4 -ml-4">
+              <div class="mt-1">
+                <div class="border-2 border-[#E67E22] rounded-full w-6 h-6 flex items-center justify-center group">
+                  <span class="text-[#E67E22] text-[10px] group-hover:bg-[#E67E22] group-hover:text-white transition-all">➔</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg mb-3"><span class="text-[#E67E22]">Des professionnels</span> pour vous
+                  servir</h4>
+                <p class="text-white text-[16px] leading-relaxed">
+                  Depuis toujours, nous concevons des logiciels pour entreprises et professionnels de tous secteurs
+                  (construction, industrie, commerce, collectivités, services aux particuliers, service à la personne,
+                  immobilier, formation, environnement...) et de toutes tailles (PME, grandes entreprises, groupements,
+                  associations, fédérations, etc.), qui expriment le besoin de centraliser tout ou partie de leur
+                  gestion dans un seul outil et pour qui les solutions standard sont trop restrictives.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-5 hover:bg-white/5 transition-colors duration-300 rounded-xl p-4 -ml-4">
+              <div class="mt-1">
+                <div class="border-2 border-[#E67E22] rounded-full w-6 h-6 flex items-center justify-center">
+                  <span class="text-[#E67E22] text-[10px]">➔</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg mb-3">Accompagnement <span class="text-[#E67E22]">et Assistance</span></h4>
+                <p class="text-white text-[16px] leading-relaxed">
+                  Pour chaque projet de logiciel que nous développons, un contact privilégié est dédié. Ce développeur
+                  dédié à votre projet vous offre un service de maintenance et d'assistance efficace et immédiat : en
+                  plus de maîtriser le fonctionnement de votre logiciel de gestion, il connaît votre métier et vos
+                  besoins.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute -bottom-20 left-1/2 -translate-x-1/2 z-30 w-[95%] max-w-4xl px-4">
+      <div class="bg-linear-to-t from-[#0e2239] to-[#1E5D9B] rounded-full p-2 lg:py-5 flex flex-col md:flex-row items-center border-[6px] border-white shadow-2xl hover:scale-[1.02] transition-transform duration-500">
+
+        <div class="flex items-center gap-4 flex-1 justify-center py-4 md:border-r border-white/10 w-full md:w-auto">
+          <div class="bg-[#E67E22] p-3 rounded-full shrink-0 shadow-lg">
+            <i data-lucide="map-pin" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="text-white">
+            <p class="font-bold text-sm lg:text-2xl">Dirección</p>
+            <p class="text-[11px] lg:text-lg text-gray-300">Malabo - Caracolas</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 flex-1 justify-center py-4 w-full md:w-auto">
+          <div class="bg-[#E67E22] p-3 rounded-full shrink-0 shadow-lg">
+            <i data-lucide="mail" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="text-white text-left">
+            <p class="text-[11px] lg:text-lg text-gray-300 leading-none mb-1">infos@anker-group.com</p>
+            <p class="font-bold text-sm">(+240) 222 667 11</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="h-24 bg-gray-100"></div>
+  <section class="py-20 bg-white relative overflow-hidden z-20"
+    style="background-image: url('../src/assets/img/background/pattern-9.png'); background-repeat: no-repeat; background-position: center; background-size: contain;">
+
+    <div class="text-center mb-16">
+      <h2 class="text-[#0B1C2E] text-3xl lg:text-4xl font-bold">Nos Différents Points De Satisfaction</h2>
+    </div>
+
+    <div class="bg-white py-20 px-4">
+      <div class="max-w-6xl mx-auto flex flex-wrap justify-center gap-16 lg:gap-12">
+
+        <div
+          class="group relative flex items-center justify-center w-72 h-72 rounded-full bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300">
+          <div
+            class="absolute top-4 right-4 w-14 h-14 bg-[#0B2545] text-white rounded-full flex items-center justify-center font-bold text-lg lg:text-xl z-20">
+            342
+          </div>
+
+          <div
+            class="absolute inset-6 border border-gray-100 rounded-full transition-colors duration-300 group-hover:border-[#1E5D9B] group-hover:border-2 z-10">
+          </div>
+
+          <div class="text-center p-10 z-20">
+            <h3
+              class="text-2xl lg:text-3xl font-extrabold text-gray-900 mb-2 transition-colors duration-300 group-hover:text-[#1E5D9B]">
+              Clientèle
+            </h3>
+            <p class="text-gray-500 text-sm lg:text-lg leading-relaxed">
+              Nos interactions sociales avec des personnes et des entreprises
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="group relative flex items-center justify-center w-72 h-72 rounded-full bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300 lg:mt-20">
+          <div
+            class="absolute bottom-4 right-4 w-14 h-14 bg-[#0B2545] text-white rounded-full flex items-center justify-center font-bold text-lg lg:text-xl z-20">
+            209
+          </div>
+          <div
+            class="absolute inset-6 border border-gray-100 rounded-full transition-colors duration-300 group-hover:border-[#1E5D9B] group-hover:border-2 z-10">
+          </div>
+          <div class="text-center p-10 z-20">
+            <h3
+              class="text-2xl lg:text-3xl font-extrabold text-gray-900 mb-2 transition-colors duration-300 group-hover:text-[#1E5D9B]">
+              Projets
+            </h3>
+            <p class="text-gray-500 text-sm lg:text-lg leading-relaxed">
+              Les produits conçus et réalisés pour notre clientèle
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="group relative flex items-center justify-center w-72 h-72 rounded-full bg-white shadow-[0_10px_40px_rgba(0,0,0,0.08)] transition-all duration-300">
+          <div
+            class="absolute top-4 left-4 w-14 h-14 bg-[#0B2545] text-white rounded-full flex items-center justify-center font-bold text-lg lg:text-xl z-20">
+            98%
+          </div>
+          <div
+            class="absolute inset-6 border border-gray-100 rounded-full transition-colors duration-300 group-hover:border-[#1E5D9B] group-hover:border-2 z-10">
+          </div>
+          <div class="text-center p-10 z-20">
+            <h3
+              class="text-2xl lg:text-3xl font-extrabold text-gray-900 mb-2 transition-colors duration-300 group-hover:text-[#1E5D9B]">
+              Satisfaction
+            </h3>
+            <p class="text-gray-500 text-sm lg:text-lg leading-relaxed">
+              Taux de satisfaction pour les différents services réalisés
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="py-20 relative overflow-hidden bg-[#0B1C2E] px-15"
+    style="background-image: linear-gradient(to right, rgba(7, 40, 74, 0.9), rgba(21, 50, 81, 0.9)), url('../src/assets/img/background/2.jpg'); background-size: cover; background-position:left">
+
+    <div class="container mx-auto px-6 relative z-10">
+      <div class="flex flex-col lg:flex-row gap-16">
+
+        <div class="lg:w-6/12">
+          <form action="#" class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <input type="text" placeholder="Nom *"
+                class="w-full bg-white/5 border border-white/20 p-4 text-white text-sm focus:outline-none focus:border-[#FF912C] transition">
+              <input type="email" placeholder="Email *"
+                class="w-full bg-white/5 border border-white/20 p-4 text-white text-sm focus:outline-none focus:border-[#FF912C] transition">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <input type="text" placeholder="Service *"
+                class="w-full bg-white/5 border border-white/20 p-4 text-white text-sm focus:outline-none focus:border-[#FF912C] transition">
+              <input type="tel" placeholder="Téléphone *"
+                class="w-full bg-white/5 border border-white/20 p-4 text-white text-sm focus:outline-none focus:border-[#FF912C] transition">
+            </div>
+            <textarea placeholder="Message" rows="6"
+              class="w-full bg-white/5 border border-white/20 p-4 lg:pb-20 text-white text-sm focus:outline-none focus:border-[#FF912C] transition"></textarea>
+            <div class="flex justify-center">
+              <button type="submit"
+                class="bg-[#FF912C] text-white font-bold py-4 px-12 hover:bg-[#e07d21] transition-colors">
+                Envoyer
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="lg:w-6/12 text-white">
+          <h2 class="text-3xl md:text-3xl font-bold leading-tight mb-6">
+            Contactez-Nous Pour Toute <br>Information Supplémentaire
+          </h2>
+          <p class="text-gray-300 text-sm lg:text-lg lg:font-semibold mb-12 leading-7">
+            Nous sommes ravis de discuter de la situation de votre organisation. N'hésitez pas à nous contacter via les
+            coordonnées ci-dessous, ou envoyez-nous votre demande.
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-6">
+              <div class="bg-[#FF912C] p-4 shrink-0 rounded-sm">
+                <i data-lucide="map-pin" class="w-6 h-6 text-white"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold mb-1">Emplacement :</h4>
+                <p class="text-gray-300 text-sm">Malabo - Caracolas</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-6">
+              <div class="bg-[#FF912C] p-4 shrink-0 rounded-sm">
+                <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold mb-1">Contact:</h4>
+                <p class="text-gray-300 text-sm">(+240) 222 667 11</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-6">
+              <div class="bg-[#FF912C] p-4 shrink-0 rounded-sm">
+                <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-bold mb-1">Adresse mail:</h4>
+                <p class="text-gray-300 text-sm">infos@anker-group.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-10">
+        <h2 class="text-[#0B1C2E] text-3xl md:text-4xl font-extrabold max-w-3xl mx-auto leading-tight">
+          Nous Avons Réalisé De Nombreux Projets, Découvrez-En Quelques-Uns Ici
+        </h2>
+      </div>
+
+      <div class="flex justify-center mb-12">
+        <div
+          class="flex flex-wrap justify-center items-center bg-gray-50 border border-gray-200 rounded-full px-2 py-1 shadow-sm">
+          <button class="px-6 py-2 rounded-full text-sm font-bold bg-[#E67E22] text-white transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Tous</button>
+          <button
+            class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Mobile</button>
+          <button class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Site
+            Web</button>
+          <button
+            class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Logiciel</button>
+          <button
+            class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Flyers</button>
+          <button
+            class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Logos</button>
+          <button
+            class="px-6 py-2 rounded-full text-sm font-medium text-gray-500 transition hover:bg-[#0B1C2E] hover:text-white active:scale-95">Cartes de
+            visite</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+          <img src="../src/assets/img/porfo/f1.jpg" alt="Projet" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+          <img src="../src/assets/img/porfo/f5.jpg" alt="Projet" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300">
+          <img src="../src/assets/img/porfo/f2.jpg" alt="Projet" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+
+        <div class="border-4 border-blue-600 rounded-lg overflow-hidden shadow-lg">
+          <img src="../src/assets/img/e4.png" alt="App Cook and Share" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="border-4 border-red-500 rounded-lg overflow-hidden shadow-lg">
+          <img src="../src/assets/img/a5.png" alt="App Car Online" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="border-4 border-cyan-400 rounded-lg overflow-hidden shadow-lg">
+          <img src="../src/assets/img/porfo/e2.png" alt="App Flexipay" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+
+        <div class="bg-gray-100 p-4 rounded shadow-sm">
+          <img src="../src/assets/img/porfo/l1.jpg" alt="Logo Maisoft" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="bg-gray-100 p-4 rounded shadow-sm">
+          <img src="../src/assets/img/porfo/l3.jpg" alt="Logo Trading" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+        <div class="bg-gray-100 p-4 rounded shadow-sm">
+          <img src="../src/assets/img/porfo/l2.jpg" alt="Logo Penja" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+
+        <div class="lg:col-span-1 border-b-4 border-yellow-400">
+          <img src="../src/assets/img/penja.jpg" alt="Website Penja" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+
+        <div></div>
+
+        <div class="lg:col-span-1 border-l-8 border-green-500">
+          <img src="../src/assets/img/porfo/04.jpg" alt="Website Macon Group" class="w-full h-auto hover:scale-105 transition-transform duration-500 cursor-pointer">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-[#F9FAFB]">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-[#0B1C2E] text-sm font-semibold mb-2">Nos Différents Services</p>
+        <h2 class="text-[#0B1C2E] text-3xl md:text-4xl font-extrabold">
+          Nous Offrons Plusieurs Services Incluant :
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/checklist.png" alt="Audit" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Audit & Design</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Analyse de vos axes de création
+            de valeur
+            et co-conception de services avec une approche de conception à coût maîtrisé.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/ux-design.png" alt="UX" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Analyse UX & Design UI</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Une direction artistique qui
+            soutient des
+            usages conçus pour et avec vos utilisateurs.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/programmer.png" alt="Dev" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Développement Web & Mobile</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Des processus de conception
+            robustes basés
+            sur des technologies récentes et maîtrisées.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/market-trends.png" alt="KPI" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Acquisition & KPIs</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Mise en place et suivi de
+            stratégies
+            d'acquisition client basées sur vos KPIs business.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/evolution.png" alt="Suivi" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Suivi & Évolution</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Nous vous accompagnons dans le
+            temps sur
+            vos défis business futurs et vos investissements.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/advice.png" alt="Conseil" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Conseil & Stratégies</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Conseils pour vous accompagner
+            dans le
+            développement de votre stratégie marketing.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/padlock.png" alt="Rédaction" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Rédaction Web</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Votre contenu est-il visible sur
+            les
+            moteurs de recherche ? Et s'il l'est, est-il suffisamment engageant pour convertir vos visiteurs ?</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+        <div class="bg-white p-10 shadow-sm border border-gray-100 flex flex-col items-center text-center hover:-translate-y-3 hover:shadow-2xl hover:border-[#E67E22] transition-all duration-300 group">
+          <img src="../src/assets/img/icons/education.png" alt="Training" class="w-20 h-20 mb-6 group-hover:scale-110 transition-transform duration-300">
+          <h3 class="text-[#0B1C2E] font-bold text-lg lg:text-2xl mb-4">Training & Integration</h3>
+          <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed mb-8 grow">Your brain interests us; making
+            you
+            acquire practical knowledge in a short time is our priority.</p>
+          <button
+            class="w-10 h-10 border-2 border-[#1E5D9B] rounded-lg flex items-center justify-center text-[#1E5D9B] hover:bg-[#1E5D9B] hover:text-white group-hover:w-full group-hover:rounded-lg transition-all">
+            <span class="text-xl">➔</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-[#F9FAFB]">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-[#0B1C2E] text-sm font-medium mb-2">Ce Que Nos Clients Pensent</p>
+        <h2 class="text-[#0B1C2E] text-3xl md:text-4xl font-extrabold">
+          Nous Avons De Nombreux Avis De Nos Clients Satisfaits.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+
+        <div class="relative">
+          <div
+            class="bg-white p-8 md:p-10 shadow-[0_10px_30px_rgba(0,0,0,0.05)] text-center rounded-sm flex flex-col items-center min-h-100 hover:shadow-[0_20px_40px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 group">
+            <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed italic mb-8 grow">
+              "Merci Anker pour mon site. Depuis que vous l'avez redessiné, j'ai gagné beaucoup plus de clients, et je
+              suis réservé tous les jours, même maintenant ! De plus, j'ai même des clients qui disent que dès qu'ils
+              ont vu votre site, ils ont su immédiatement qu'il était excellent !"
+            </p>
+            <div class="flex gap-1 mb-4">
+              <span class="text-[#1E5D9B] text-xs">★★★★★</span>
+            </div>
+            <h4 class="text-[#0B1C2E] font-bold text-lg">Franck Tchami</h4>
+            <p class="text-gray-400 text-xs lg:text-lg mb-12">CEO JCE</p>
+          </div>
+          <div class="absolute -bottom-10 left-1/2 -translate-x-1/2">
+            <div class="relative group">
+              <img src="../src/assets/img/resource/img1.jpg" alt="Franck Tchami"
+                class="w-24 h-24 rounded-full border-4 border-white shadow-lg object-cover group-hover:border-[#E67E22] group-hover:scale-110 transition-all duration-300">
+              <div
+                class="absolute -bottom-1 -right-2 bg-[#1E5D9B] w-8 h-8 rounded-full flex items-center justify-center border-2 border-white group-hover:rotate-12 transition-transform">
+                <span class="text-white text-[10px]">❞</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div
+            class="bg-white p-8 md:p-10 shadow-[0_10px_30px_rgba(0,0,0,0.05)] text-center rounded-sm flex flex-col items-center min-h-100 hover:shadow-[0_20px_40px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 group">
+            <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed italic mb-8 grow">
+              "Nous travaillons ensemble depuis plusieurs années sur différents sujets. L'équipe fait preuve de
+              professionnalisme, d'innovation et de flexibilité quel que soit le projet confié. Je tiens
+              particulièrement à remercier les équipes de développement qui ont toujours fourni un travail de qualité,
+              beau et maintenable."
+            </p>
+            <div class="flex gap-1 mb-4">
+              <span class="text-[#1E5D9B] text-xs">★★★</span>
+              <span class="text-gray-400 text-xs lg:text-sm italic mx-1">About</span>
+              <span class="text-[#1E5D9B] text-xs">★★</span>
+            </div>
+            <h4 class="text-[#0B1C2E] font-bold text-lg">Roger Etem</h4>
+            <p class="text-gray-400 text-xs lg:text-lg mb-12">CEO Retserv Sarl</p>
+          </div>
+          <div class="absolute -bottom-10 left-1/2 -translate-x-1/2">
+            <div class="relative group">
+              <img src="../src/assets/img/resource/img3.JPG" alt="Roger Etem"
+                class="w-24 h-24 rounded-full border-4 border-white shadow-lg object-cover group-hover:border-[#E67E22] group-hover:scale-110 transition-all duration-300">
+              <div
+                class="absolute -bottom-2 -right-2 bg-[#1E5D9B] w-8 h-8 rounded-full flex items-center justify-center border-2 border-white group-hover:rotate-12 transition-transform">
+                <span class="text-white text-[10px]">❞</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div
+            class="bg-white p-8 md:p-10 shadow-[0_10px_30px_rgba(0,0,0,0.05)] text-center rounded-sm flex flex-col items-center min-h-100 hover:shadow-[0_20px_40px_rgba(0,0,0,0.1)] hover:-translate-y-2 transition-all duration-300 group">
+            <p class="text-gray-500 text-[13px] lg:text-[16px] leading-relaxed italic mb-8 grow">
+              "En 2021, nous avons lancé une refonte complète de notre plateforme DrymCash. Un projet important
+              parfaitement mené par les équipes d'Anker qui ont apporté à la fois leur expertise et de précieux
+              conseils."
+            </p>
+            <div class="flex gap-1 mb-4">
+              <span class="text-[#1E5D9B] text-xs">★★★★★</span>
+            </div>
+            <h4 class="text-[#0B1C2E] font-bold text-lg">Goula Hyacinthe</h4>
+            <p class="text-gray-400 text-xs lg:text-lg mb-12">Senior Director</p>
+          </div>
+          <div class="absolute -bottom-1 left-1/2 -translate-x-1/2">
+            <div class="relative group">
+              <img src="../src/assets/img/resource/img4.jpg" alt="Goula Hyacinthe"
+                class="w-24 h-24 rounded-full border-4 border-white shadow-lg object-cover group-hover:border-[#E67E22] group-hover:scale-110 transition-all duration-300">
+              <div
+                class="absolute -bottom-2 -right-2 bg-[#1E5D9B] w-8 h-8 rounded-full flex items-center justify-center border-2 border-white group-hover:rotate-12 transition-transform">
+                <span class="text-white text-[10px]">❞</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <div class="h-24 bg-[#F9FAFB]"></div>
+  <section class="bg-gray-100 py-12 px-4">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/get.png" alt="Logo 1" class="max-h-full object-contain">
+        </div>
+      </div>
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/ret.png" alt="Logo 2" class="max-h-full object-contain">
+        </div>
+      </div>
+
+      <div class="hidden md:block"></div>
+      <div class="hidden md:block"></div>
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/electro.png" alt="Logo 3" class="max-h-full object-contain">
+        </div>
+      </div>
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/restau.png" alt="Logo 4" class="max-h-full object-contain">
+        </div>
+      </div>
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/itrade.png" alt="Logo 5" class="max-h-full object-contain">
+        </div>
+      </div>
+
+      <div class="relative bg-white aspect-square shadow-sm flex flex-col justify-between overflow-hidden">
+        <div class="grow flex items-center justify-center">
+          <img src="../src/assets/img/clients/erender.png" alt="Logo 6" class="max-h-full object-contain">
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <footer class="bg-[#0B1C2E] text-white pt-20 pb-10">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+
+        <div class="space-y-6">
+          <img src="../src/assets/img/logo.png" alt="Anker Logo" class="w-32">
+          <p class="text-gray-400 text-sm leading-relaxed">
+            L'agence web Anker se distingue des autres agences de transformation numérique en offrant un accompagnement
+            complet et à long terme. De l'analyse de votre structure au développement de solutions numériques durables
+            et évolutives, vos défis commerciaux sont au centre de toute notre attention.
+          </p>
+          <div class="space-y-3 text-sm text-gray-300">
+            <div class="flex items-center gap-3">
+              <i data-lucide="clock"></i> Lundi - Samedi de 09H-19H
+            </div>
+            <div class="flex items-center gap-3">
+              <i data-lucide="map-pin"></i> Malabo - Caracolas
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-8">Dernières Nouvelles</h4>
+          <div class="space-y-6">
+            <div class="flex gap-4 group cursor-pointer">
+              <img src="../src/assets/img/b.png" alt="" class="w-20 h-20 object-cover rounded-sm">
+              <div>
+                <h5 class="font-bold text-sm group-hover:text-[#FF912C] transition">Message groupé WhatsApp</h5>
+                <p class="text-gray-500 text-xs mt-2">25 janvier, 2024</p>
+              </div>
+            </div>
+            <div class="flex gap-4 group cursor-pointer">
+              <img src="../src/assets/img/projet.jpg" alt="" class="w-20 h-20 object-cover rounded-sm">
+              <div>
+                <h5 class="font-bold text-sm group-hover:text-[#FF912C] transition">Présentation de projet à Getsmarter
+                </h5>
+                <p class="text-gray-500 text-xs mt-2">15 février, 2025</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xl font-bold mb-8">Bulletin D'information</h4>
+          <p class="text-gray-400 text-sm mb-6">Inscrivez-vous à notre liste de diffusion pour recevoir les dernières
+            mises à jour et offres.</p>
+
+          <form class="flex mb-8">
+            <input type="email" placeholder="Entrez votre adresse e-mail..."
+              class="bg-white/5 border border-white/20 px-4 py-3 text-sm w-full focus:outline-none focus:border-[#FF912C]">
+            <button class="bg-[#1E5D9B] px-4 hover:bg-[#164a7d] transition">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+
+          <h4 class="text-lg font-bold mb-4">Suivez-nous :</h4>
+          <div class="flex gap-2">
+            <a href="#"
+              class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-[#FF912C] hover:border-[#FF912C] transition">f</a>
+            <a href="#"
+              class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-[#FF912C] hover:border-[#FF912C] transition">g+</a>
+            <a href="#"
+              class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-[#FF912C] hover:border-[#FF912C] transition">t</a>
+            <a href="#"
+              class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-[#FF912C] hover:border-[#FF912C] transition">s</a>
+            <a href="#"
+              class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-[#FF912C] hover:border-[#FF912C] transition">in</a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="border-t border-white/10 pt-8 flex flex-col md:row justify-between items-center text-xs text-gray-500">
+        <p>© 2021 Anker. Conçu par Anker</p>
+        <nav class="flex gap-6 mt-4 md:mt-0">
+          <a href="#" class="hover:text-white">Accueil</a>
+          <a href="#" class="hover:text-white">Nos Services</a>
+          <a href="#" class="hover:text-white">Portfolio</a>
+          <a href="#" class="hover:text-white">Contact</a>
+          <a href="#" class="hover:text-white">Chat</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+  <script>
+    window.addEventListener('scroll', () => {
+  const navbar = document.getElementById('navbar');
+  const topBar = document.getElementById('topBar');
+  
+  if (window.scrollY > 50) {
+    navbar.classList.add('shadow-lg', 'scale-95');
+    topBar.classList.add('opacity-0', '-translate-y-full');
+  } else {
+    navbar.classList.remove('shadow-lg', 'scale-95');
+    topBar.classList.remove('opacity-0', '-translate-y-full');
+  }
+});
+  </script>
+  <script src="../src/assets/js/script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+
+</html>
